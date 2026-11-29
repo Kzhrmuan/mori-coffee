@@ -16,12 +16,7 @@
         </a>
     </div>
 
-    {{-- Pesan sukses --}}
-    @if(session('success'))
-        <div class="alert alert-success">
-            {{ session('success') }}
-        </div>
-    @endif
+   
 
     {{-- Tabel pelanggan --}}
     <div class="card shadow-sm">
