@@ -4,11 +4,11 @@
 
 Mori Coffee merupakan aplikasi berbasis web yang dirancang untuk membantu pengelolaan operasional cafe, mulai dari pengelolaan kategori menu, produk, pelanggan, hingga transaksi pemesanan. Aplikasi ini dikembangkan menggunakan Laravel dan MySQL dengan tampilan antarmuka yang mengusung tema kopi yang sederhana, modern, dan responsif.
 
-## 📌 Tentang Proyek
+##  Tentang Proyek
 
 Mori Coffee dibuat sebagai proyek tugas mata kuliah untuk menerapkan konsep pengembangan aplikasi web menggunakan framework Laravel. Sistem ini bertujuan untuk mempermudah pengelolaan data cafe secara terstruktur, mengurangi kesalahan pencatatan manual, dan membantu proses pengelolaan pesanan.
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
 - **Login & Logout** — Autentikasi pengguna untuk mengakses sistem.
 - **Dashboard** — Halaman utama yang menampilkan tampilan dan informasi sistem.
@@ -21,7 +21,7 @@ Mori Coffee dibuat sebagai proyek tugas mata kuliah untuk menerapkan konsep peng
 - **Validasi Formulir** — Memastikan data yang dimasukkan sesuai aturan.
 - **Keamanan Formulir** — Menggunakan CSRF protection dari Laravel.
 
-## 🛠️ Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
@@ -34,7 +34,7 @@ Mori Coffee dibuat sebagai proyek tugas mata kuliah untuk menerapkan konsep peng
 | JavaScript | Interaksi antarmuka |
 | Git & GitHub | Version control dan kolaborasi |
 
-## 📂 Struktur Aplikasi
+##  Struktur Aplikasi
 
 ```text
 mori-coffee/
@@ -61,7 +61,7 @@ mori-coffee/
 └── README.md
 ```
 
-## ⚙️ Instalasi dan Menjalankan Aplikasi
+##  Instalasi dan Menjalankan Aplikasi
 
 ### 1. Clone Repository
 
@@ -136,15 +136,14 @@ Buka aplikasi melalui browser:
 http://127.0.0.1:8000
 ```
 
-## 👥 Tim Pengembang
+##  Tim Pengembang
 
 | Nama | Kontribusi |
 |---|---|
 | Muhammad Anis | Pengembangan aplikasi, integrasi fitur, database, antarmuka, dan pengelolaan repository |
 | Gilang | Pengembangan fitur sesuai pembagian tugas kelompok |
-| Anggota lainnya | Sesuaikan dengan anggota dan kontribusi aktual |
 
-## 🎓 Tujuan Pengembangan
+##  Tujuan Pengembangan
 
 Proyek Mori Coffee bertujuan untuk:
 
@@ -155,6 +154,6 @@ Proyek Mori Coffee bertujuan untuk:
 5. Mengelola database relasional menggunakan MySQL.
 6. Menerapkan kolaborasi pengembangan menggunakan Git dan GitHub.
 
-## 📄 Lisensi
+##  Lisensi
 
 Proyek ini dikembangkan untuk keperluan pembelajaran dan tugas akademik.
