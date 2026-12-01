@@ -16,21 +16,6 @@
         </a>
     </div>
 
-    {{-- Notifikasi sukses --}}
-    @if(session('success'))
-        <div class="alert alert-success alert-dismissible fade show">
-            {{ session('success') }}
-            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-        </div>
-    @endif
-
-    {{-- Notifikasi error --}}
-    @if(session('error'))
-        <div class="alert alert-danger">
-            {{ session('error') }}
-        </div>
-    @endif
-
     <div class="card shadow-sm border-0">
         <div class="card-body">
 

@@ -5,6 +5,7 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\OrderController;
+use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
 Route::redirect('/', '/login');
@@ -54,6 +55,16 @@ Route::middleware('auth')->group(function () {
 
         // CRUD Produk
         Route::resource('products', ProductController::class);
+		
+	// Profil pengguna
+	Route::get('/profile', [ProfileController::class, 'index'])
+		->name('profile.index');
+
+	Route::put('/profile/name', [ProfileController::class, 'updateName'])
+		->name('profile.updateName');
+
+	Route::put('/profile/password', [ProfileController::class, 'updatePassword'])
+		->name('profile.updatePassword');
 
     });
 
