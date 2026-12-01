@@ -1,58 +1,160 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Mori Coffee ☕
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Sistem Manajemen Cafe Berbasis Web**
 
-## About Laravel
+Mori Coffee merupakan aplikasi berbasis web yang dirancang untuk membantu pengelolaan operasional cafe, mulai dari pengelolaan kategori menu, produk, pelanggan, hingga transaksi pemesanan. Aplikasi ini dikembangkan menggunakan Laravel dan MySQL dengan tampilan antarmuka yang mengusung tema kopi yang sederhana, modern, dan responsif.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📌 Tentang Proyek
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Mori Coffee dibuat sebagai proyek tugas mata kuliah untuk menerapkan konsep pengembangan aplikasi web menggunakan framework Laravel. Sistem ini bertujuan untuk mempermudah pengelolaan data cafe secara terstruktur, mengurangi kesalahan pencatatan manual, dan membantu proses pengelolaan pesanan.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## ✨ Fitur Utama
 
-## Learning Laravel
+- **Login & Logout** — Autentikasi pengguna untuk mengakses sistem.
+- **Dashboard** — Halaman utama yang menampilkan tampilan dan informasi sistem.
+- **Manajemen Kategori** — Mengelola kategori produk cafe.
+- **Manajemen Produk** — Menambah, melihat, mengubah, dan menghapus produk, termasuk harga, deskripsi, kategori, serta status ketersediaan.
+- **Manajemen Customer** — Mengelola data pelanggan.
+- **Manajemen Pesanan (Orders)** — Membuat dan mengelola pesanan pelanggan.
+- **Detail Pesanan (Order Items)** — Menyimpan detail produk dalam setiap pesanan beserta jumlah dan harga.
+- **Profil Pengguna** — Mengubah nama dan password akun.
+- **Validasi Formulir** — Memastikan data yang dimasukkan sesuai aturan.
+- **Keamanan Formulir** — Menggunakan CSRF protection dari Laravel.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🛠️ Teknologi yang Digunakan
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Teknologi | Kegunaan |
+|---|---|
+| PHP | Bahasa pemrograman backend |
+| Laravel | Framework pengembangan web |
+| MySQL | Database |
+| Blade | Template halaman web |
+| Bootstrap | Styling dan responsive interface |
+| HTML & CSS | Struktur dan tampilan web |
+| JavaScript | Interaksi antarmuka |
+| Git & GitHub | Version control dan kolaborasi |
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## 📂 Struktur Aplikasi
 
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```text
+mori-coffee/
+├── app/
+│   ├── Http/Controllers/
+│   └── Models/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+├── resources/
+│   └── views/
+│       ├── auth/
+│       ├── categories/
+│       ├── customers/
+│       ├── orders/
+│       ├── products/
+│       ├── profile/
+│       └── layouts/
+├── routes/
+│   └── web.php
+├── public/
+│   └── images/
+├── .env.example
+└── README.md
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## ⚙️ Instalasi dan Menjalankan Aplikasi
 
-## Contributing
+### 1. Clone Repository
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+git clone https://github.com/Kzhrmuan/mori-coffee.git
+```
 
-## Code of Conduct
+### 2. Masuk ke Folder Proyek
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+cd mori-coffee
+```
 
-## Security Vulnerabilities
+### 3. Install Dependencies
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+composer install
+```
 
-## License
+### 4. Salin File Environment
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Salin `.env.example` menjadi `.env`.
+
+```bash
+copy .env.example .env
+```
+
+### 5. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Konfigurasi Database
+
+Buat database MySQL dengan nama:
+
+```text
+mori_coffee
+```
+
+Kemudian sesuaikan konfigurasi database pada file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=mori_coffee
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Sesuaikan username dan password database dengan konfigurasi komputer masing-masing.
+
+### 7. Jalankan Migration dan Seeder
+
+```bash
+php artisan migrate --seed
+```
+
+Perintah ini digunakan untuk membuat tabel database dan mengisi data awal yang telah disediakan oleh seeder.
+
+### 8. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Buka aplikasi melalui browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 👥 Tim Pengembang
+
+| Nama | Kontribusi |
+|---|---|
+| Muhammad Anis | Pengembangan aplikasi, integrasi fitur, database, antarmuka, dan pengelolaan repository |
+| Gilang | Pengembangan fitur sesuai pembagian tugas kelompok |
+| Anggota lainnya | Sesuaikan dengan anggota dan kontribusi aktual |
+
+## 🎓 Tujuan Pengembangan
+
+Proyek Mori Coffee bertujuan untuk:
+
+1. Menerapkan framework Laravel dalam pengembangan aplikasi berbasis web.
+2. Memahami konsep MVC (Model, View, Controller).
+3. Menerapkan operasi CRUD (Create, Read, Update, Delete).
+4. Mengimplementasikan autentikasi dan validasi data.
+5. Mengelola database relasional menggunakan MySQL.
+6. Menerapkan kolaborasi pengembangan menggunakan Git dan GitHub.
+
+## 📄 Lisensi
+
+Proyek ini dikembangkan untuk keperluan pembelajaran dan tugas akademik.
