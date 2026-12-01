@@ -1,4 +1,4 @@
-# Mori Coffee ☕
+# Mori Coffee 
 
 **Sistem Manajemen Cafe Berbasis Web**
 
